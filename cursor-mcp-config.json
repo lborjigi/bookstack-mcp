@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "bookstack": {
+      "command": "python",
+      "args": ["/home/borjigin/dev/bookstack-mcp/server.py"],
+      "env": {
+        "BS_URL": "http://192.168.1.193:6875",
+        "BS_TOKEN_ID": "your_token_id_here",
+        "BS_TOKEN_SECRET": "your_token_secret_here"
+      }
+    }
+  }
+}
+
